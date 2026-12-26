@@ -18,9 +18,9 @@ p {
 .title {
     text-transform: uppercase;
     color: var(--gray-100);
-    margin-top: 0.9em;
+    margin-top: 0.6em;
     font-family: "Big Shoulders", sans-serif;
-    font-size: 2rem;
+    font-size: 2.5rem;
     font-weight: 700;
 }
 
@@ -44,7 +44,7 @@ main {
     max-width: 375px; 
 }
 section {
-    padding: 4.375rem;
+    padding: 2rem;
 }
 section:nth-child(1) {
     border-radius: 0.625em 0.625em 0 0;
