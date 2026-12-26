@@ -1,0 +1,104 @@
+:root {
+    --gold: hsl(31, 77%, 52%);
+    --cyan: hsl(184, 100%, 22%);
+    --green: hsl(179, 100%, 13%);
+    --gray-100: hsl(0, 0%, 95%);
+    --transparent-white: hsla(0, 0%, 100%, 0.75);
+}
+
+.learn-more, p {
+    font-family: "Lexend Deca", sans-serif;
+}
+
+p {
+    color: var(--transparent-white);
+    font-weight: 400;
+    font-size: 0.938rem; /* 15px */
+}
+.title {
+    text-transform: uppercase;
+    color: var(--gray-100);
+    margin-top: 0.9em;
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/*  Desgin   */
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: var(--gray-100);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.5;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin: auto;
+    width: 80%;
+    max-width: 375px; 
+}
+section {
+    padding: 20px;
+}
+section:nth-child(1) {
+    border-radius: 0.625em 0.625em 0 0;
+}
+section:nth-child(3) {
+    border-radius: 0 0 0.625em 0.625em;
+}
+.sedan {
+    background-color: var(--gold);
+    .learn-more {
+        color: var(--gold);
+    }
+}
+.suvs {
+    background-color: var(--cyan);
+    .learn-more {
+        color: var(--cyan);
+    }
+}
+.luxury {
+    background-color: var(--green);
+    .learn-more {
+        color: var(--green);
+    }
+}
+.learn-more {
+    padding: 0.714em 1.786em;
+    background-color: var(--gray-100);
+    border-radius: 1.9rem;
+    text-decoration: none;
+    margin-top: 1em;
+    display: inline-block;
+    font-size: 0.875rem;
+}
+.learn-more:hover, .learn-more:focus-visible {
+    background-color: inherit;
+    border: 0.143em solid var(--gray-100);
+    color: var(--gray-100);
+}
+
+
+@media(min-width: 1133px) {
+    main {
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: 1440px;   
+}
+    section {
+        padding: 6.25rem;
+    }
+    section:nth-child(1) {
+        border-radius: 0.625em 0 0 0.625em;
+    }
+    section:nth-child(3) {
+        border-radius: 0 0.625em 0.625em 0;
+    }
+    
+}
